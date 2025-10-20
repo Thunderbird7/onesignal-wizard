@@ -1,0 +1,21 @@
+{
+  "defaults": {
+    "title": "Test Notification",
+    "message": "This is a test notification",
+    "platform": "all"
+  },
+  "targets": {
+    "test_users": {
+      "type": "subscription_ids",
+      "ids": ["your_subscription_id_here"]
+    },
+    "external_test": {
+      "type": "external_user_ids", 
+      "ids": ["user123", "user456"]
+    },
+    "ios_users": {
+      "type": "segments",
+      "segments": ["iOS Users"]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "onesignal-push-notifier",
+  "version": "1.0.0",
+  "description": "Easy-to-use OneSignal push notification sender with CLI support",
+  "main": "Onesignal-Wizard.js",
+  "bin": {
+    "onesignal-send": "./Onesignal-Wizard.js"
+  },
+  "scripts": {
+    "start": "node Onesignal-Wizard.js",
+    "test": "node Onesignal-Wizard.js --help",
+    "send:test": "node Onesignal-Wizard.js -s \"your_subscription_id_here\" -t \"Test\" -m \"Hello from CLI\"",
+    "send:ios": "node Onesignal-Wizard.js --platform ios -t \"iOS Update\" -m \"New features available for iOS users\"",
+    "send:android": "node Onesignal-Wizard.js --platform android -t \"Android Update\" -m \"New features available for Android users\"",
+    "setup": "cp .env.example .env && echo 'Please edit .env file with your OneSignal credentials'"
+  },
+  "keywords": [
+    "onesignal",
+    "push-notifications",
+    "cli",
+    "mobile",
+    "notifications"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {}
+}
